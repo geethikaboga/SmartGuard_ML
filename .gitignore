@@ -1,0 +1,10 @@
+
+venv/
+venv_new/
+__pycache__/
+*.pyc
+models_backup/
+models/
+data/
+.env
+*.db
